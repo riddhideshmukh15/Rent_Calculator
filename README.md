@@ -1,85 +1,70 @@
 # 🏠 Rent Calculator
 
-A simple Python console-based Rent Calculator that helps users calculate and split rent expenses among roommates. This beginner-friendly project demonstrates the use of Python fundamentals such as user input, variables, arithmetic operations, and functions.
+A beginner-friendly Python project that calculates the total monthly expenses of a hostel room or shared flat and divides the bill among the people living together.
 
-## 📌 Features
+## ✨ Features
 
-* 🏠 Calculates the total rent amount
-* 💡 Includes additional expenses (such as electricity or maintenance)
-* 👥 Splits the total cost among roommates
-* 🧮 Displays the final amount each person has to pay
-* ✅ Simple and easy-to-use console interface
+* 🏠 Calculates rent expenses
+* 🍱 Calculates food expenses
+* ⚡ Calculates electricity bill based on units and price per unit
+* 💰 Supports extra expenses
+* 👥 Divides the total bill among multiple people
+* 🧾 Displays a complete bill summary
+* 🔄 Allows the user to calculate another bill
+* ⚠️ Checks that the number of persons is greater than 0
+* 🔢 Supports decimal amounts
 
-## 🛠️ Technologies Used
+## 🛠️ Concepts Used
 
-* Python 3
+* `input()`
+* Variables
+* `float()`
+* `int()`
+* `if` statements
+* `while` loop
+* `continue`
+* Arithmetic operators
+* `round()`
+* `.lower()`
 
-## 📂 Project Structure
+## 🚀 How to Run
 
-```
-Rent_Calculator/
-│── rent_calculator.py
-│── README.md
-```
+Make sure Python is installed on your computer.
 
-## ▶️ How to Run
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/riddhideshmukh15/Rent_Calculator.git
-```
-
-2. Open the project folder:
-
-```bash
-cd Rent_Calculator
-```
-
-3. Run the program:
+Open the terminal in the project folder and run:
 
 ```bash
-python rent_calculator.py
+python Rent_calculator.py
 ```
 
-## 💻 Sample Output
+## 📌 Example
 
-```
+```text
 ========== RENT CALCULATOR ==========
 
-Enter monthly rent: 12000
-Enter electricity bill: 1800
-Enter maintenance charges: 700
-Enter number of roommates: 4
+Enter hostel/flat rent: 12000
+Enter total food expense: 6000
+Enter electricity units consumed: 100
+Enter charge per electricity unit: 10
+Enter extra expenses: 500
+Enter number of persons: 4
 
-------------------------------------
-Total Expenses: Rs 14500
-Each Person Pays: Rs 3625.0
-------------------------------------
+========== BILL SUMMARY ==========
+Rent              : 12000.0
+Food Expense      : 6000.0
+Electricity Bill  : 1000.0
+Extra Expenses    : 500.0
+----------------------------------
+Total Bill        : 19500.0
+Number of Persons : 4
+Each Person Pays  : 4875.0
+==================================
 ```
 
-## 📚 Concepts Used
+## 🎯 Purpose
 
-* Variables
-* User Input
-* Arithmetic Operators
-* Functions
-* Conditional Statements
-* Console Output Formatting
+This project was created to practice Python fundamentals while building a simple real-life expense-sharing application.
 
-## 🚀 Future Improvements
-
-* Add room-wise rent calculation
-* Save rent records to a file
-* Generate monthly rent reports
-* Add a graphical user interface (GUI) using Tkinter
-* Store data using a database
-* Export bills as PDF
-
-## 👩‍💻 Author
+## 👨‍💻 Author
 
 **Riddhi Deshmukh**
-
----
-
-⭐ If you like this project, consider giving it a star on GitHub!
