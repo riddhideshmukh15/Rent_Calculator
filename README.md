@@ -61,10 +61,6 @@ Each Person Pays  : 4875.0
 ==================================
 ```
 
-## 🎯 Purpose
-
-This project was created to practice Python fundamentals while building a simple real-life expense-sharing application.
-
 ## 👨‍💻 Author
 
 **Riddhi Deshmukh**
