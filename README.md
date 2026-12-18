@@ -55,7 +55,7 @@ Unpaid Persons: 1
 ```
 
 ## 🎯 Purpose
-This project helps students and people sharing a hostel or flat manage their monthly expenses and keep track of payments easily.
+This project helps students and people sharing a hostel or flat manage their monthly expenses and keep track of payments easily .
 
 ## 👩‍💻 Author
 **Riddhi Deshmukh**
