@@ -14,13 +14,8 @@ while True:
         print("Number of persons must be greater than 0.")
         continue
 
-    # Calculate electricity bill
     electricity_bill = electricity_units * charge_per_unit
-
-    # Calculate total bill
     total_bill = rent + food + electricity_bill + extra_expense
-
-    # Calculate each person's share
     each_person = total_bill / persons
 
     print("\n========== BILL SUMMARY ==========")
@@ -32,11 +27,33 @@ while True:
     print("Total Bill        :", round(total_bill, 2))
     print("Number of Persons :", persons)
     print("Each Person Pays  :", round(each_person, 2))
-    print("==================================")
+    
+    paid_count = 0
+    unpaid_count = 0
+
+    print("\n========== PAYMENT STATUS ==========")
+
+    for i in range(persons):
+        name = input(f"\nEnter person {i+1} name: ")
+
+        status = input("Has paid? (yes/no): ").lower()
+
+        if status == "yes":
+            print(name, "- Paid")
+            paid_count += 1
+
+        else:
+            print(name, "- Not Paid")
+            unpaid_count += 1
+
+    print("\n========== PAYMENT REPORT ==========")
+    print("Total Persons :", persons)
+    print("Paid Persons  :", paid_count)
+    print("Unpaid Persons:", unpaid_count)
+    
 
     again = input("\nDo you want to calculate another bill? (yes/no): ")
 
     if again.lower() != "yes":
         print("Thank you for using Rent Calculator!")
         break
-
